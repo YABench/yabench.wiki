@@ -10,10 +10,10 @@ Then you're ready to download the `.zip` file from the [latest release](https://
 That's it. The framework is ready to stress the engines! :)
 
 ## Visualizing results
-To improve readability of the benchmarking results we built a small web application which you can run locally. The results are recorded in the `results` folder in the same folder where `config.json` is located.
+To improve readability of the benchmarking results we built a small web application which you can run locally or use the version published [online](yabench.github.io/yabench-reports). The results are recorded in the `results` folder in the same folder where `config.json` is located.
 
 After you run a test suite, the corresponding `results` folder will (among others) contain the following two files:
 * `ORACLE_<name of a test>` which contains the oracle results with precision/recall metrics, etc.
 * `P_<name of a test>` which contains performance metrics (memory consumption, cpu usage, etc.)
 
-To run the web application, you need to open `index.html` from the `yabench-reports` folder with your favourite browser (tested on Firefox). And load these two files via the **Browse** buttons at the top-left corner.
+To run the web application locally, you need to open `index.html` from the `yabench-reports` folder with your favourite browser (tested on Firefox). And load these two files via the **Browse** buttons at the top-left corner.
