@@ -17,3 +17,14 @@ After you run a test suite, the corresponding `results` folder will (among other
 * `P_<name of a test>` which contains performance metrics (memory consumption, cpu usage, etc.)
 
 To run the web application locally, you need to open `index.html` from the `yabench-reports` folder with your favourite browser (tested on Firefox). And load these two files via the **Browse** buttons at the top-left corner.
+
+An example of the chart with precision and recall values per window, borders of the ideal windows calculated by the oracle:
+![Precision and Recall / Window](http://yabench.github.io/yabench-one/Experiment_1/csparql/ORACLE_small_pr.png)
+
+An example of the chart with the window and result size, and delay per window:
+
+![Window and Result size, and Delay per Window](http://yabench.github.io/yabench-one/Experiment_1/csparql/ORACLE_small_delay.png) 
+
+An example of the chart with the performance metrics, such as CPU, Memory, Threads:
+
+![Performance metrics (CPU, Memory, Threads)](http://yabench.github.io/yabench-one/Experiment_1/csparql/P_small.png)
