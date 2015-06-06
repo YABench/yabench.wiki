@@ -18,6 +18,8 @@ After you run a test suite, the corresponding `results` folder will (among other
 
 To run the web application locally, you need to open `index.html` from the `yabench-reports` folder with your favourite browser (tested on Firefox). And load these two files via the **Browse** buttons at the top-left corner.
 
+### Examples
+
 An example of the chart with precision and recall values per window, borders of the ideal windows calculated by the oracle:
 ![Precision and Recall / Window](http://yabench.github.io/yabench-one/Experiment_1/csparql/ORACLE_small_pr.png)
 
