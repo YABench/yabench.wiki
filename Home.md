@@ -28,3 +28,5 @@ An example of the chart with the window and result size, and delay per window:
 An example of the chart with the performance metrics, such as CPU, Memory, Threads:
 
 ![Performance metrics (CPU, Memory, Threads)](http://yabench.github.io/yabench-one/Experiment_1/csparql/P_small.png)
+
+Also the application allows you to export the charts in several possible formats such as PNG, SVG, PDF, etc. More you can print each individual chart directly from the application.
