@@ -31,3 +31,7 @@ The following parameters are specific to our custom implementation of a stream g
 * `interval` [_integer number_ + _s_ | _m_ | _h_]: This parameter defines the duration between two measurements of one sensor.
 
 * `stations` [_integer number_]: This parameter defines how many stations shall be simulated in the streaming scenario.
+
+* `min_temp` [_integer number_]: This parameter defines the minimum temperature of generated temperature observations.
+
+* `max_temp` [_integer number_]: This parameter defines the maximum temperature of generated temperature observations.
