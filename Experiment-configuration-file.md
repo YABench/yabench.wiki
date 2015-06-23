@@ -1,6 +1,6 @@
 **YABench** uses configuration files (`config.json`) to define experiments. Based on defined parameters in `config.json` an experiment is executed. The following paragraph describes all currently supported parameters which can be used in a configuration file. See an example [here](https://github.com/YABench/yabench-one/blob/master/Experiment_1/csparql/config.json).
 
-Parameters can be divided into two groups: First, there are overall parameters, which manage the general flow of an experiment. Second, there are stream generator specific parameters, which influence the way streams are generated. Customized stream generators can be implemented, which make use of their own parameters.
+Parameters can be divided into two groups: First, there are [overall parameters](https://github.com/YABench/yabench/wiki/Experiment-configuration-file#overall-parameters), which manage the general flow of an experiment. Second, there are [stream generator specific parameters](https://github.com/YABench/yabench/wiki/Experiment-configuration-file#stream-generator-dependent-parameters), which influence the way streams are generated. Customized stream generators can be implemented, which make use of their own parameters.
 
 # Overall parameters
 
