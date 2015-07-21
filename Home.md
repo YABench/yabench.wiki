@@ -21,14 +21,14 @@ To run the web application locally, you need to open `index.html` from the `yabe
 ### Examples
 
 An example of the chart with precision and recall values per window, borders of the ideal windows calculated by the oracle:
-![Precision and Recall / Window](http://yabench.github.io/yabench-one/Experiment_1/csparql/ORACLE_small_pr.png)
+![Precision and Recall / Window](http://yabench.github.io/images/examples/example_pr.png)
 
 An example of the chart with the window and result size, and delay per window:
 
-![Window and Result size, and Delay per Window](http://yabench.github.io/yabench-one/Experiment_1/csparql/ORACLE_small_delay.png) 
+![Window and Result size, and Delay per Window](http://yabench.github.io/yabench-one/images/examples/example_d.png) 
 
 An example of the chart with the performance metrics, such as CPU, Memory, Threads:
 
-![Performance metrics (CPU, Memory, Threads)](http://yabench.github.io/yabench-one/Experiment_1/csparql/P_small.png)
+![Performance metrics (CPU, Memory, Threads)](http://yabench.github.io/yabench-one/images/examples/example_p.png)
 
 Also the application allows you to export the charts in several possible formats such as PNG, SVG, PDF, etc. More you can print each individual chart directly from the application.
