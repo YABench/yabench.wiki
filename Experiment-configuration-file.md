@@ -12,6 +12,8 @@ Parameters can be divided into two groups: First, there are [overall parameters]
 
 * `runs` [_integer number_ (default = 1)]: This parameter defines how many runs of each test shall be made. Having multiple runs of the same test increases the validity of the resulting measurements and reduces the influence of random effects on the measurements.
 
+* `enginename` [_string_ (default = unknown)]: This parameter is used to provide the engine name in the first line of result files. Consecutively, this name is used for labelling output graphs when using the yabench-reports web application to visualize the results.
+
 * `graceful` [_true | false_ (default)]: If set to _true_, the oracle becomes aware of window border shifts which occur due to slight delays during run time. Applying this mode results in higher precision and recall values and may reveal unknown issues of examined engines. More info [here](https://github.com/YABench/yabench-one/blob/master/Experiment_4/README.md).
 
 * `duration` [_integer number_ + _s_ | _m_ | _h_]: This parameter defines how long one run of a test should last.
