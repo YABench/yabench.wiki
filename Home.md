@@ -31,4 +31,4 @@ An example of the chart with the performance metrics, such as CPU, Memory, Threa
 
 ![Performance metrics (CPU, Memory, Threads)](http://yabench.github.io/images/examples/example_p.png)
 
-Also the application allows you to export the charts in several possible formats such as PNG, SVG, PDF, etc. More you can print each individual chart directly from the application.
+Also the application allows you to export the charts in several formats such as PNG, SVG, PDF, etc. More you can print each individual chart directly from the application.
