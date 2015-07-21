@@ -15,6 +15,7 @@ To improve readability of the benchmarking results we built a small web applicat
 After you run a test suite, the corresponding `results` folder will (among others) contain the following two files:
 * `ORACLE_<testname>` which contains the oracle results with precision/recall metrics, etc.
 * `P_<testname>` which contains performance metrics (memory consumption, cpu usage, etc.)
+* `BOXPLOTS_<testname>` which contains boxplots for precision, recall, and delay measurements (is only created if the *boxplots* parameter in the config file is set to *true* and if *runs* is greater than one.
 
 To run the web application locally, you need to open `index.html` from the `yabench-reports` folder with your favourite browser (tested on Firefox). And load these two files via the **Browse** buttons at the top-left corner.
 
